@@ -1,0 +1,6 @@
+{
+  "kind": "cache",
+  "max_staleness_ms": 500,
+  "max_alert_delay_ms": 500,
+  "cache_scope": "per-user"
+}

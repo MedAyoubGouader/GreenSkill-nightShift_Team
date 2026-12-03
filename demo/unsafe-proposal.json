@@ -1,0 +1,6 @@
+{
+  "kind": "cache",
+  "max_staleness_ms": 60000,
+  "max_alert_delay_ms": 60000,
+  "cache_scope": "global"
+}
