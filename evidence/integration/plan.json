@@ -1,0 +1,10 @@
+{
+  "path": "national_prototype/mission.py",
+  "sha256": "668ed0c698faeff903dd6761224fecf6a2d73c0831c54e0bd0883739ac53383b",
+  "replacements": [
+    {
+      "old": "def build_cards(equipment, measurements):\n    cards = []\n    comparisons = 0\n    for item in equipment:\n        reading = None\n        for candidate in measurements:\n            comparisons += 1\n            if candidate['id'] == item['id']:\n                reading = candidate\n                break\n        cards.append({'id': item['id'], 'label': item['label'], 'value': None if reading is None else reading['value']})\n    return {'cards': cards, 'operations': comparisons}\n",
+      "new": "def build_cards(equipment, measurements):\n    first = {}\n    operations = 0\n    for candidate in measurements:\n        operations += 1\n        first.setdefault(candidate['id'], candidate)\n    cards = []\n    for item in equipment:\n        operations += 1\n        reading = first.get(item['id'])\n        cards.append({'id': item['id'], 'label': item['label'], 'value': None if reading is None else reading['value']})\n    return {'cards': cards, 'operations': operations}\n"
+    }
+  ]
+}

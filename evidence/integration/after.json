@@ -1,0 +1,35 @@
+{
+  "tool": "GreenSkill",
+  "version": "1.0.0",
+  "language": "Python AST",
+  "mode": "read-only",
+  "policy": {
+    "critical_paths": [
+      "national_prototype/",
+      "alerts/"
+    ],
+    "max_staleness_ms": 2000,
+    "max_alert_delay_ms": 1000,
+    "preserve_archive": true,
+    "isolate_users": true
+  },
+  "findings": [],
+  "warnings": [],
+  "stats": {
+    "files_scanned": 2,
+    "bytes_scanned": 770,
+    "entries_seen": 4,
+    "elapsed_ms": 18.917,
+    "findings": 0,
+    "source_code_executed": false
+  },
+  "limits": {
+    "max_file_bytes": 524288,
+    "max_total_bytes": 12582912,
+    "max_files": 500,
+    "max_entries": 20000,
+    "max_findings": 300
+  },
+  "coverage": "complete_within_declared_scope",
+  "disclaimer": "Pistes à confirmer par Claude et des tests. Aucun gain énergétique ou carbone mesuré. Aucun code du projet exécuté. Les autres langages nécessitent une revue manuelle."
+}

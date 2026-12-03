@@ -1,0 +1,10 @@
+{
+  "status": "applied_unverified",
+  "path": "national_prototype/mission.py",
+  "backup": "mission.py.greenskill-original",
+  "sha256_after": "c86bda2849a88184270f31ab16ceaf16932e33c876d5e11daf0181ec498ca48a",
+  "tests_run": false,
+  "diff": "--- a/national_prototype/mission.py\n+++ b/national_prototype/mission.py\n@@ -6,14 +6,14 @@\n \n \n def build_cards(equipment, measurements):\n+    first = {}\n+    operations = 0\n+    for candidate in measurements:\n+        operations += 1\n+        first.setdefault(candidate['id'], candidate)\n     cards = []\n-    comparisons = 0\n     for item in equipment:\n-        reading = None\n-        for candidate in measurements:\n-            comparisons += 1\n-            if candidate['id'] == item['id']:\n-                reading = candidate\n-                break\n+        operations += 1\n+        reading = first.get(item['id'])\n         cards.append({'id': item['id'], 'label': item['label'], 'value': None if reading is None else reading['value']})\n-    return {'cards': cards, 'operations': comparisons}\n+    return {'cards': cards, 'operations': operations}\n",
+  "origin": "Correction préparée et appliquée selon le protocole GreenSkill. Exécution du skill dans Claude non vérifiée.",
+  "project": "Prototype explorateur fourni ; réponse partielle au sujet national."
+}

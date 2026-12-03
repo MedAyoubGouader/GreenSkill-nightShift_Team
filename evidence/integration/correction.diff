@@ -1,0 +1,25 @@
+--- a/national_prototype/mission.py
++++ b/national_prototype/mission.py
+@@ -6,14 +6,14 @@
+ 
+ 
+ def build_cards(equipment, measurements):
++    first = {}
++    operations = 0
++    for candidate in measurements:
++        operations += 1
++        first.setdefault(candidate['id'], candidate)
+     cards = []
+-    comparisons = 0
+     for item in equipment:
+-        reading = None
+-        for candidate in measurements:
+-            comparisons += 1
+-            if candidate['id'] == item['id']:
+-                reading = candidate
+-                break
++        operations += 1
++        reading = first.get(item['id'])
+         cards.append({'id': item['id'], 'label': item['label'], 'value': None if reading is None else reading['value']})
+-    return {'cards': cards, 'operations': comparisons}
++    return {'cards': cards, 'operations': operations}
