@@ -70,6 +70,7 @@ Ne jamais affirmer une économie d'énergie ou de CO2 sur la seule base d'un tem
 ## 6. Livrer des preuves lisibles
 
 Utiliser le modèle [rapport](references/report-template.md).
+Pour une restitution sur projet open source avec comparaison tokens/gains, suivre [le protocole de coût](references/token-cost.md). Distinguer compteurs fournisseur observés et estimation du texte ; ne jamais inventer une consommation Claude. Identifier licence, commit et extrait analysé.
 Séparer hypothèse, résultat vérifié et limite non vérifiée. Indiquer les tests réellement exécutés et ceux restant à faire.
 Pour le défi GreenSkill, appliquer le skill au code du sujet national et conserver le diff et les preuves. Identifier séparément les exemples pédagogiques ; ils ne prouvent pas l'intégration au projet national.
 Ne pas proclamer le défi terminé si cette application réelle manque.
