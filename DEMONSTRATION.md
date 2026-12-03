@@ -29,3 +29,10 @@ Ouvrir le cockpit. Cocher les préparatifs ; simuler une batterie faible puis un
 ## 2:50 — Conclusion
 
 « Notre contribution est une méthode réutilisable, des scripts contrôlés et des résultats reproductibles. Nous montrons aussi les limites : pas de promesse environnementale non mesurée, pas de correction aveugle. »
+
+
+## Restitution demandée : open source et tokens
+
+Ouvrir `case_studies/thealgorithms_bfs/README.md`, montrer la source MIT à commit figé puis le diff dans `evidence/opensource/correction.diff`. Lire le diagnostic et la réponse IA. Montrer `results.json` et `token-comparison.json` : médianes CPU, temps écoulé, mémoire et budget tokens estimé. Annoncer explicitement les exclusions du comptage et l'absence de test Claude.
+
+Rejouer `python -B case_studies/thealgorithms_bfs/run.py` pour les 4864 comparaisons et les mesures. Les chiffres varient selon le PC ; le fichier de résultats est remplacé. Le cas open source complète les fixtures pédagogiques du site.

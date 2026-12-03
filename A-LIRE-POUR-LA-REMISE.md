@@ -8,9 +8,13 @@ Le skill se trouve dans `.claude/skills/greenskill-analyser/`. Conserver ce doss
 
 `national_prototype/mission.py` est utilisé par le cockpit local. Les preuves de correction sont dans `evidence/integration/` : état avant, diff, plan, diagnostics et reçu. Le prototype est partiel ; si votre équipe utilise un autre projet final, y appliquer aussi le skill.
 
+## Restitution open source et coût en tokens
+
+Lire `RESTITUTION.md` pour le texte de dépôt et `case_studies/thealgorithms_bfs/README.md` pour le cas TheAlgorithms/Python, version figée sous MIT. Les preuves sont dans `evidence/opensource/`. La procédure a été utilisée dans un contexte Codex indépendant, puis vérifiée sur 4864 comparaisons. Le coût est une estimation de 5896 tokens avec un tokenizer de référence, pas un relevé réel Claude/Codex. Cette distinction figure dans la restitution ; ne pas annoncer une mesure réelle de tokens ni une exécution Claude.
+
 ## Vérifications et mesures
 
-`tests/`, `verify.py`, `demo/` et `evidence/` rendent les essais reproductibles. Les trois benchmarks sont explicitement pédagogiques ; leurs pourcentages ne sont pas attribués à un code importé et ne mesurent pas l’énergie ou le CO₂.
+`tests/`, `verify.py`, `demo/` et `evidence/` rendent les essais reproductibles. Les trois benchmarks de `demo/` sont explicitement pédagogiques ; leurs pourcentages ne sont pas attribués à un code importé et ne mesurent pas l’énergie ou le CO₂.
 
 ## Support complémentaire
 

@@ -29,6 +29,12 @@ Un assistant peut suggérer un cache ou une structure plus rapide sans vérifier
 - `evidence/integration/before.json`, `after.json`, `plan.json`, `correction.diff`, `receipt.json` : traçabilité de la correction.
 - Lancer `/greenskill-analyser national_prototype diagnostic` dans Claude Code et conserver le résultat réel.
 
+## Restitution sur projet open source et coût des tokens
+
+Le cas [TheAlgorithms/Python](case_studies/thealgorithms_bfs/README.md), sous MIT à commit figé, conserve le fichier original, la proposition issue d'une revue Codex avec les instructions GreenSkill, le plan appliqué, les diagnostics et le diff. Les 4864 comparaisons et les doctests sont passés ; trois charges sont mesurées avec des lots alternés, et la mémoire est observée séparément. Voir `evidence/opensource/` et `RESTITUTION.md`.
+
+Le budget de 5896 tokens est une estimation fondée sur les textes archivés avec `cl100k_base`, pas une mesure réelle des tokens du fournisseur. Les exclusions et le scénario de réutilisation sont explicites. Le script `token_cost.py` accepte aussi des relevés fournisseur réels, avec gestion des compteurs de cache. Aucun relevé réel Claude ni activation dans Claude n'est prétendu.
+
 ## Limites
 
 Le scanner est heuristique sur AST, pas une analyse sémantique exhaustive. Le garde travaille sur des valeurs déclaratives. La sécurité des scripts n’est pas une isolation de code hostile. Les chiffres de démonstration ne mesurent pas l’énergie ni le carbone. Le prototype est une réponse partielle au sujet national ; toute autre application de l’équipe doit recevoir sa propre analyse.
