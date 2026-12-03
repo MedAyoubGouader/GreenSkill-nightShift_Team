@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-03T21:53:22Z",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "clock": "perf_counter_ns"
+  },
+  "kind": "controlled_demonstration",
+  "cpu": {
+    "before": {
+      "median_ms": 216.1282,
+      "min_ms": 197.4529,
+      "max_ms": 276.8079,
+      "samples_ms": [
+        200.8765,
+        216.5038,
+        216.1282,
+        197.4729,
+        197.4529,
+        197.7231,
+        225.5403,
+        276.8079,
+        237.1552
+      ]
+    },
+    "after": {
+      "median_ms": 1.3532,
+      "min_ms": 1.0316,
+      "max_ms": 2.4346,
+      "samples_ms": [
+        1.5276,
+        1.4404,
+        1.3532,
+        1.3318,
+        1.2514,
+        1.0316,
+        2.4346,
+        1.4454,
+        1.2724
+      ]
+    },
+    "n": 1600,
+    "repeats": 9,
+    "before_operations": 1280800,
+    "after_operations": 3200,
+    "results_equal": true
+  },
+  "memory": {
+    "before_peak_bytes": 502552,
+    "after_peak_bytes": 6672,
+    "events": 60000,
+    "visible_window": 300,
+    "results_equal": true,
+    "archive_unchanged": true,
+    "scope": "Allocations Python temporaires de la fonction ; archive créée avant mesure ; hors RSS et stockage archive"
+  },
+  "network": {
+    "before_calls": 24,
+    "after_calls": 1,
+    "results_equal": true,
+    "scope": "Appels simulés au même snapshot stable pendant un rafraîchissement ; aucune mesure réseau réelle"
+  },
+  "guard": {
+    "unsafe": {
+      "decision": "reject",
+      "reasons": [
+        "max_staleness_ms : 60000 > 2000",
+        "max_alert_delay_ms : 60000 > 1000",
+        "Cache non isolé par utilisateur ou isolation non précisée"
+      ],
+      "runtime_verified": false,
+      "notice": "Valeurs déclaratives : vérifier leur exactitude avec des tests. Cette décision ne prouve ni la sécurité ni le gain et ne vaut pas autorisation."
+    },
+    "compatible": {
+      "decision": "eligible_for_testing",
+      "reasons": [],
+      "runtime_verified": false,
+      "notice": "Valeurs déclaratives : vérifier leur exactitude avec des tests. Cette décision ne prouve ni la sécurité ni le gain et ne vaut pas autorisation."
+    }
+  },
+  "limits": [
+    "Fixtures pédagogiques avant/après, pas de benchmark indépendant du skill Claude.",
+    "Durées variables selon la machine ; compteurs déterministes pour ce scénario.",
+    "Aucune mesure de joules, watts ou CO2.",
+    "Le cache local suppose des snapshots stables et une séparation par utilisateur.",
+    "Le prototype national est vérifié séparément ; adaptation au futur projet complet de l’équipe à poursuivre."
+  ]
+}

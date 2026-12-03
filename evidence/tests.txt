@@ -1,0 +1,65 @@
+test_bad_policy_rejected (test_greenskill.MissionTests.test_bad_policy_rejected) ... ok
+test_empty_index (test_greenskill.MissionTests.test_empty_index) ... ok
+test_guard_eligible_not_verified (test_greenskill.MissionTests.test_guard_eligible_not_verified) ... ok
+test_guard_missing_guarantees (test_greenskill.MissionTests.test_guard_missing_guarantees) ... ok
+test_guard_protects_archive (test_greenskill.MissionTests.test_guard_protects_archive) ... ok
+test_guard_rejects_stale_global_cache (test_greenskill.MissionTests.test_guard_rejects_stale_global_cache) ... ok
+test_history_archive_and_boundary (test_greenskill.MissionTests.test_history_archive_and_boundary) ... ok
+test_history_invalid_window_preserves_exception (test_greenskill.MissionTests.test_history_invalid_window_preserves_exception) ... ok
+test_index_duplicates_missing_order_and_no_mutation (test_greenskill.MissionTests.test_index_duplicates_missing_order_and_no_mutation) ... ok
+test_snapshot_missing_key_preserved (test_greenskill.MissionTests.test_snapshot_missing_key_preserved) ... ok
+test_snapshots_user_isolation_and_empty (test_greenskill.MissionTests.test_snapshots_user_isolation_and_empty) ... ok
+test_ambiguous_match_refused (test_greenskill.PatchTests.test_ambiguous_match_refused) ... ok
+test_backup_collision_preserved (test_greenskill.PatchTests.test_backup_collision_preserved) ... ok
+test_invalid_syntax_no_changes (test_greenskill.PatchTests.test_invalid_syntax_no_changes) ... ok
+test_preview_no_write (test_greenskill.PatchTests.test_preview_no_write) ... ok
+test_stale_hash_refused (test_greenskill.PatchTests.test_stale_hash_refused) ... ok
+test_symlink_refused_when_supported (test_greenskill.PatchTests.test_symlink_refused_when_supported) ... skipped 'Création de symlinks non autorisée sur ce Windows'
+test_traversal_absolute_and_secret_refused (test_greenskill.PatchTests.test_traversal_absolute_and_secret_refused) ... ok
+test_write_backup_and_newlines (test_greenskill.PatchTests.test_write_backup_and_newlines) ... ok
+test_bulk_read (test_greenskill.ScannerTests.test_bulk_read) ... ok
+test_chunk_read_clean (test_greenskill.ScannerTests.test_chunk_read_clean) ... ok
+test_comments_and_strings_ignored (test_greenskill.ScannerTests.test_comments_and_strings_ignored) ... ok
+test_deferred_function_not_loop (test_greenskill.ScannerTests.test_deferred_function_not_loop) ... ok
+test_dict_get_not_network (test_greenskill.ScannerTests.test_dict_get_not_network) ... ok
+test_file_limit (test_greenskill.ScannerTests.test_file_limit) ... ok
+test_html_escapes_untrusted_names (test_greenskill.ScannerTests.test_html_escapes_untrusted_names) ... ok
+test_invalid_syntax_reported (test_greenskill.ScannerTests.test_invalid_syntax_reported) ... ok
+test_io_loop (test_greenskill.ScannerTests.test_io_loop) ... ok
+test_nested_generator (test_greenskill.ScannerTests.test_nested_generator) ... ok
+test_nested_loop (test_greenskill.ScannerTests.test_nested_loop) ... ok
+test_network_comprehension (test_greenskill.ScannerTests.test_network_comprehension) ... ok
+test_network_loop_alias (test_greenskill.ScannerTests.test_network_loop_alias) ... ok
+test_network_single_call_clean (test_greenskill.ScannerTests.test_network_single_call_clean) ... ok
+test_no_project_execution (test_greenskill.ScannerTests.test_no_project_execution) ... ok
+test_numeric_accumulation_clean (test_greenskill.ScannerTests.test_numeric_accumulation_clean) ... ok
+test_persistent_collection (test_greenskill.ScannerTests.test_persistent_collection) ... ok
+test_policy_marks_critical (test_greenskill.ScannerTests.test_policy_marks_critical) ... ok
+test_secrets_and_dependencies_excluded (test_greenskill.ScannerTests.test_secrets_and_dependencies_excluded) ... ok
+test_simple_loop_clean (test_greenskill.ScannerTests.test_simple_loop_clean) ... ok
+test_size_limit (test_greenskill.ScannerTests.test_size_limit) ... ok
+test_string_accumulation (test_greenskill.ScannerTests.test_string_accumulation) ... ok
+test_checklist_and_alarm (test_http.HttpTests.test_checklist_and_alarm) ... ok
+test_csrf_origin_rejected (test_http.HttpTests.test_csrf_origin_rejected) ... ok
+test_custom_analysis_detects_loop_without_executing (test_http.HttpTests.test_custom_analysis_detects_loop_without_executing) ... ok
+test_custom_analysis_does_not_confuse_comment_with_code (test_http.HttpTests.test_custom_analysis_does_not_confuse_comment_with_code) ... ok
+test_custom_analysis_enforces_utf8_byte_limit (test_http.HttpTests.test_custom_analysis_enforces_utf8_byte_limit) ... ok
+test_custom_analysis_protected_against_cross_site (test_http.HttpTests.test_custom_analysis_protected_against_cross_site) ... ok
+test_custom_analysis_rejects_empty_and_wrong_types (test_http.HttpTests.test_custom_analysis_rejects_empty_and_wrong_types) ... ok
+test_custom_analysis_rejects_extra_fields (test_http.HttpTests.test_custom_analysis_rejects_extra_fields) ... ok
+test_custom_analysis_rejects_paths_and_non_python (test_http.HttpTests.test_custom_analysis_rejects_paths_and_non_python) ... ok
+test_custom_analysis_reports_syntax_line (test_http.HttpTests.test_custom_analysis_reports_syntax_line) ... ok
+test_host_rebinding_rejected (test_http.HttpTests.test_host_rebinding_rejected) ... ok
+test_invalid_actions_rejected (test_http.HttpTests.test_invalid_actions_rejected) ... ok
+test_live_audit_fixed_scope (test_http.HttpTests.test_live_audit_fixed_scope) ... ok
+test_missing_custom_header_rejected (test_http.HttpTests.test_missing_custom_header_rejected) ... ok
+test_offline_freezes_last_received_values_and_timestamp (test_http.HttpTests.test_offline_freezes_last_received_values_and_timestamp) ... ok
+test_path_traversal_not_served (test_http.HttpTests.test_path_traversal_not_served) ... ok
+test_sessions_isolated (test_http.HttpTests.test_sessions_isolated) ... ok
+test_static_csp_no_external_assets (test_http.HttpTests.test_static_csp_no_external_assets) ... ok
+test_unknown_route (test_http.HttpTests.test_unknown_route) ... ok
+
+----------------------------------------------------------------------
+Ran 60 tests in 1.116s
+
+OK (skipped=1)
