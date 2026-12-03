@@ -1,10 +1,10 @@
 {
-  "total": 60,
-  "passed": 59,
+  "total": 67,
+  "passed": 66,
   "skipped": 1,
   "failures": 0,
   "errors": 0,
-  "generated_at_utc": "2026-12-03T21:53:20Z",
+  "generated_at_utc": "2026-12-03T23:10:54Z",
   "skipped_reasons": [
     "Création de symlinks non autorisée sur ce Windows"
   ]

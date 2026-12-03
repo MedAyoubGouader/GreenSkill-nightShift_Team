@@ -58,8 +58,15 @@ test_path_traversal_not_served (test_http.HttpTests.test_path_traversal_not_serv
 test_sessions_isolated (test_http.HttpTests.test_sessions_isolated) ... ok
 test_static_csp_no_external_assets (test_http.HttpTests.test_static_csp_no_external_assets) ... ok
 test_unknown_route (test_http.HttpTests.test_unknown_route) ... ok
+test_anthropic_cache_buckets_are_included (test_restitution.RestitutionTests.test_anthropic_cache_buckets_are_included) ... ok
+test_codex_cache_is_not_added_twice (test_restitution.RestitutionTests.test_codex_cache_is_not_added_twice) ... ok
+test_impossible_cache_is_rejected (test_restitution.RestitutionTests.test_impossible_cache_is_rejected) ... ok
+test_negative_or_boolean_counters_are_rejected (test_restitution.RestitutionTests.test_negative_or_boolean_counters_are_rejected) ... ok
+test_open_source_equivalence_and_original_doctests (test_restitution.RestitutionTests.test_open_source_equivalence_and_original_doctests) ... ok
+test_regressions_are_preserved (test_restitution.RestitutionTests.test_regressions_are_preserved) ... ok
+test_zero_duration_is_not_divided (test_restitution.RestitutionTests.test_zero_duration_is_not_divided) ... ok
 
 ----------------------------------------------------------------------
-Ran 60 tests in 1.116s
+Ran 67 tests in 1.125s
 
 OK (skipped=1)
