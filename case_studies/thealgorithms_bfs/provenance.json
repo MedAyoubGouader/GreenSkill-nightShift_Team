@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/TheAlgorithms/Python",
+  "commit": "30507bbe41397065728167fb09aa820f9fce8dc7",
+  "upstream_path": "graphs/breadth_first_search_shortest_path_2.py",
+  "source_url": "https://github.com/TheAlgorithms/Python/blob/30507bbe41397065728167fb09aa820f9fce8dc7/graphs/breadth_first_search_shortest_path_2.py",
+  "license": "MIT",
+  "license_file": "LICENSE.upstream.txt",
+  "upstream_sha256": "a1d424e2be9a510f07066fa18065b7eeadb59788db1135c9f457b5129dfe6219",
+  "optimized_sha256": "c4265fab8efdf3808321a45990fb65f4f4aa5b9a233669ac197b17c176e2d8c5",
+  "modified_function": "bfs_shortest_path",
+  "validation_engine": "Independent Codex agent, fresh context with GreenSkill instructions and source excerpt.",
+  "claude_runtime_tested": false,
+  "upstream_contribution": false,
+  "scope": "Local reviewed case study. No upstream repository or existing doctest modified."
+}
