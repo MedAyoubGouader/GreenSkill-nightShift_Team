@@ -1,0 +1,4 @@
+# Conserver les octets exacts des fichiers et des preuves SHA-256.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Les lignes de contexte vides d'un patch contiennent un espace significatif.
+*.diff -whitespace
