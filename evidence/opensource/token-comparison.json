@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "token_budget": {
+    "kind": "reference_text_tokenization",
+    "encoding": "cl100k_base",
+    "tokenizer": "tiktoken",
+    "tokenizer_version": "0.14.0",
+    "input_tokens": 4283,
+    "output_tokens": 1613,
+    "total_tokens": 5896,
+    "provider_usage_observed": false,
+    "notice": "Comptage exact des deux textes avec cet encodage de référence. Estimation du budget IA, pas un relevé Claude/Codex ni une borne de sa facture.",
+    "excluded": [
+      "Instructions système et enveloppe des messages",
+      "Raisonnement interne",
+      "Autres appels outils et orchestration",
+      "Préparation du projet et essais",
+      "Différences de tokenizer, cache et tarification du fournisseur"
+    ],
+    "prompt_sha256": "d2880cc21e4038ae08296da98fcf94feaa349f4ad8fabb18c80e6267f3058279",
+    "response_sha256": "3a8e0b5a82c4916933962b4924d4bce6b2d52096b5c6fa2aa337748d07fd9893"
+  },
+  "comparison": [
+    {
+      "case": "chain_64",
+      "cpu_ms_saved_per_call": 0.011881547290544449,
+      "wall_ms_saved_per_call": 0.008342599437237495,
+      "peak_bytes_saved": 1208,
+      "cpu_reduction_percent": 25.52934059286147,
+      "cpu_speedup": 1.3428107229894395,
+      "cpu_seconds_saved_for_1000_calls": 0.011881547290544449,
+      "cpu_ms_saved_per_1000_reference_tokens_for_1000_calls": 2.015187803688,
+      "budget_tokens_counted_once": 5896,
+      "interpretation": "Un même patch est réutilisé 1000 fois, sans nouveau modèle. Projection de charge, pas mesure de 1000 appels ni rentabilité énergétique."
+    },
+    {
+      "case": "chain_8192",
+      "cpu_ms_saved_per_call": 111.50568181818181,
+      "wall_ms_saved_per_call": 109.64674696969696,
+      "peak_bytes_saved": 427928,
+      "cpu_reduction_percent": 95.15151515151516,
+      "cpu_speedup": 20.625,
+      "cpu_seconds_saved_for_1000_calls": 111.50568181818181,
+      "cpu_ms_saved_per_1000_reference_tokens_for_1000_calls": 18912.089860614284,
+      "budget_tokens_counted_once": 5896,
+      "interpretation": "Un même patch est réutilisé 1000 fois, sans nouveau modèle. Projection de charge, pas mesure de 1000 appels ni rentabilité énergétique."
+    },
+    {
+      "case": "layered_24x20",
+      "cpu_ms_saved_per_call": 3.89813733125649,
+      "wall_ms_saved_per_call": 4.257506048805816,
+      "peak_bytes_saved": 303184,
+      "cpu_reduction_percent": 81.6482582837723,
+      "cpu_speedup": 5.449074074074074,
+      "cpu_seconds_saved_for_1000_calls": 3.89813733125649,
+      "cpu_ms_saved_per_1000_reference_tokens_for_1000_calls": 661.1494795211144,
+      "budget_tokens_counted_once": 5896,
+      "interpretation": "Un même patch est réutilisé 1000 fois, sans nouveau modèle. Projection de charge, pas mesure de 1000 appels ni rentabilité énergétique."
+    }
+  ],
+  "limits": [
+    "Les unités tokens, secondes CPU et octets restent distinctes.",
+    "Aucun seuil de rentabilité énergétique ne peut être déduit sans mesurer l’inférence et l’exécution.",
+    "Une baisse CPU peut accompagner une hausse du pic mémoire.",
+    "Un compteur nul à cause de la résolution de l’horloge ne signifie pas un coût nul."
+  ],
+  "metrics_sha256": "b4ef55afbe6f20d8ecef9fbe94ab4b2d47f42a7a9085d364bc3b74f125c0db19"
+}

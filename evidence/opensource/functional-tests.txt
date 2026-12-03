@@ -1,0 +1,77 @@
+4864 comparaisons identiques; entrées inchangées.
+Trying:
+    bfs_shortest_path(demo_graph, "G", "D")
+Expecting:
+    ['G', 'C', 'A', 'B', 'D']
+ok
+Trying:
+    bfs_shortest_path(demo_graph, "G", "G")
+Expecting:
+    ['G']
+ok
+Trying:
+    bfs_shortest_path(demo_graph, "G", "Unknown")
+Expecting:
+    []
+ok
+Trying:
+    bfs_shortest_path_distance(demo_graph, "G", "D")
+Expecting:
+    4
+ok
+Trying:
+    bfs_shortest_path_distance(demo_graph, "A", "A")
+Expecting:
+    0
+ok
+Trying:
+    bfs_shortest_path_distance(demo_graph, "A", "Unknown")
+Expecting:
+    -1
+ok
+1 item had no tests:
+    greenskill_oss_upstream
+2 items passed all tests:
+   3 tests in greenskill_oss_upstream.bfs_shortest_path
+   3 tests in greenskill_oss_upstream.bfs_shortest_path_distance
+6 tests in 3 items.
+6 passed.
+Test passed.
+Trying:
+    bfs_shortest_path(demo_graph, "G", "D")
+Expecting:
+    ['G', 'C', 'A', 'B', 'D']
+ok
+Trying:
+    bfs_shortest_path(demo_graph, "G", "G")
+Expecting:
+    ['G']
+ok
+Trying:
+    bfs_shortest_path(demo_graph, "G", "Unknown")
+Expecting:
+    []
+ok
+Trying:
+    bfs_shortest_path_distance(demo_graph, "G", "D")
+Expecting:
+    4
+ok
+Trying:
+    bfs_shortest_path_distance(demo_graph, "A", "A")
+Expecting:
+    0
+ok
+Trying:
+    bfs_shortest_path_distance(demo_graph, "A", "Unknown")
+Expecting:
+    -1
+ok
+1 item had no tests:
+    greenskill_oss_optimized
+2 items passed all tests:
+   3 tests in greenskill_oss_optimized.bfs_shortest_path
+   3 tests in greenskill_oss_optimized.bfs_shortest_path_distance
+6 tests in 3 items.
+6 passed.
+Test passed.

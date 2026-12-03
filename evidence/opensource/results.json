@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "kind": "reviewed_open_source_case_study",
+  "generated_at_utc": "2026-12-03T23:06:00Z",
+  "environment": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "wall_clock": "perf_counter_ns",
+    "cpu_clock": "process_time_ns",
+    "cpu_resolution_seconds": 1e-07
+  },
+  "protocol": {
+    "repeats": 9,
+    "warmups_per_version": 2,
+    "alternating_order": true,
+    "timing_scope": "Lots calibrés séparément vers 150 ms minimum, 32768 itérations maximum; temps normalisés par appel, même graphe. Calibration supplémentaire avant mesure.",
+    "memory_runs": 5,
+    "memory_scope": "Allocations Python de la fonction, résultat inclus; graphe préconstruit exclu; pas le RSS.",
+    "work_scope": "Appels explicites à list(sequence), instrumentés séparément des chronométrages."
+  },
+  "checks": {
+    "comparison_cases": 4864,
+    "all_equal": true,
+    "inputs_unchanged": true,
+    "doctests": [
+      {
+        "module": "greenskill_oss_upstream",
+        "attempted": 6,
+        "failed": 0
+      },
+      {
+        "module": "greenskill_oss_optimized",
+        "attempted": 6,
+        "failed": 0
+      }
+    ],
+    "contract": "Graphes finis fermés; clés str; listes de voisins ordonnées."
+  },
+  "cases": [
+    {
+      "name": "chain_64",
+      "vertices": 64,
+      "edges": 63,
+      "path_length": 64,
+      "results_equal": true,
+      "before": {
+        "wall_ms": {
+          "median": 0.04528811264554562,
+          "min": 0.04344893040888167,
+          "max": 0.05939864608719198,
+          "samples": [
+            0.04344893040888167,
+            0.05054503113999458,
+            0.04894023828865421,
+            0.043753371242891956,
+            0.045145653939886274,
+            0.04408743568914162,
+            0.04528811264554562,
+            0.05445686433793663,
+            0.05939864608719198
+          ]
+        },
+        "cpu_ms": {
+          "median": 0.046540752775521256,
+          "min": 0.04230977525047387,
+          "max": 0.059233685350663416,
+          "samples": [
+            0.04230977525047387,
+            0.05077173030056864,
+            0.046540752775521256,
+            0.04230977525047387,
+            0.046540752775521256,
+            0.04230977525047387,
+            0.046540752775521256,
+            0.05500270782561603,
+            0.059233685350663416
+          ]
+        },
+        "timing_iterations_per_sample": 3693,
+        "python_peak_bytes": {
+          "median": 4256,
+          "min": 4256,
+          "max": 4424,
+          "samples": [
+            4424,
+            4256,
+            4256,
+            4256,
+            4256
+          ]
+        },
+        "instrumented_work": {
+          "explicit_list_copy_calls": 63,
+          "copied_elements": 2016
+        }
+      },
+      "after": {
+        "wall_ms": {
+          "median": 0.03694551320830813,
+          "min": 0.035514539221617264,
+          "max": 0.04221913692276669,
+          "samples": [
+            0.0364442831215971,
+            0.040894474692478325,
+            0.035514539221617264,
+            0.03694551320830813,
+            0.04221913692276669,
+            0.03890574712643678,
+            0.03639538213349466,
+            0.03646225045372051,
+            0.041490925589836664
+          ]
+        },
+        "cpu_ms": {
+          "median": 0.03465920548497681,
+          "min": 0.03465920548497681,
+          "max": 0.03781004234724743,
+          "samples": [
+            0.03465920548497681,
+            0.03465920548497681,
+            0.03465920548497681,
+            0.03465920548497681,
+            0.03781004234724743,
+            0.03781004234724743,
+            0.03465920548497681,
+            0.03781004234724743,
+            0.03781004234724743
+          ]
+        },
+        "timing_iterations_per_sample": 4959,
+        "python_peak_bytes": {
+          "median": 3048,
+          "min": 3048,
+          "max": 3048,
+          "samples": [
+            3048,
+            3048,
+            3048,
+            3048,
+            3048
+          ]
+        },
+        "instrumented_work": {
+          "explicit_list_copy_calls": 0,
+          "copied_elements": 0
+        }
+      },
+      "cpu_ms_saved_per_call": 0.011881547290544449,
+      "wall_ms_saved_per_call": 0.008342599437237495,
+      "peak_bytes_saved": 1208
+    },
+    {
+      "name": "chain_8192",
+      "vertices": 8192,
+      "edges": 8191,
+      "path_length": 8192,
+      "results_equal": true,
+      "before": {
+        "wall_ms": {
+          "median": 115.37395,
+          "min": 111.93615,
+          "max": 139.88505,
+          "samples": [
+            117.07955,
+            139.31895,
+            113.1398,
+            111.93615,
+            115.37395,
+            112.5889,
+            118.44025,
+            139.88505,
+            114.7019
+          ]
+        },
+        "cpu_ms": {
+          "median": 117.1875,
+          "min": 109.375,
+          "max": 132.8125,
+          "samples": [
+            109.375,
+            132.8125,
+            109.375,
+            109.375,
+            117.1875,
+            109.375,
+            117.1875,
+            132.8125,
+            117.1875
+          ]
+        },
+        "timing_iterations_per_sample": 2,
+        "python_peak_bytes": {
+          "median": 740032,
+          "min": 740032,
+          "max": 740200,
+          "samples": [
+            740200,
+            740032,
+            740032,
+            740032,
+            740032
+          ]
+        },
+        "instrumented_work": {
+          "explicit_list_copy_calls": 8191,
+          "copied_elements": 33550336
+        }
+      },
+      "after": {
+        "wall_ms": {
+          "median": 5.727203030303031,
+          "min": 4.754015151515151,
+          "max": 6.220760606060606,
+          "samples": [
+            4.860990909090909,
+            5.727203030303031,
+            5.4107393939393935,
+            4.754015151515151,
+            6.220760606060606,
+            5.536448484848485,
+            5.763909090909091,
+            5.821584848484848,
+            6.002778787878788
+          ]
+        },
+        "cpu_ms": {
+          "median": 5.681818181818182,
+          "min": 4.734848484848484,
+          "max": 6.15530303030303,
+          "samples": [
+            5.208333333333333,
+            5.681818181818182,
+            5.681818181818182,
+            4.734848484848484,
+            6.15530303030303,
+            5.681818181818182,
+            5.681818181818182,
+            6.15530303030303,
+            6.15530303030303
+          ]
+        },
+        "timing_iterations_per_sample": 33,
+        "python_peak_bytes": {
+          "median": 312104,
+          "min": 312104,
+          "max": 312104,
+          "samples": [
+            312104,
+            312104,
+            312104,
+            312104,
+            312104
+          ]
+        },
+        "instrumented_work": {
+          "explicit_list_copy_calls": 0,
+          "copied_elements": 0
+        }
+      },
+      "cpu_ms_saved_per_call": 111.50568181818181,
+      "wall_ms_saved_per_call": 109.64674696969696,
+      "peak_bytes_saved": 427928
+    },
+    {
+      "name": "layered_24x20",
+      "vertices": 482,
+      "edges": 10992,
+      "path_length": 22,
+      "results_equal": true,
+      "before": {
+        "wall_ms": {
+          "median": 5.182452777777778,
+          "min": 4.968822222222222,
+          "max": 6.002533333333333,
+          "samples": [
+            5.127716666666667,
+            5.182452777777778,
+            5.100372222222223,
+            4.968822222222222,
+            6.002533333333333,
+            5.336172222222222,
+            5.697258333333334,
+            5.64295,
+            5.052577777777778
+          ]
+        },
+        "cpu_ms": {
+          "median": 4.774305555555555,
+          "min": 4.774305555555555,
+          "max": 6.076388888888889,
+          "samples": [
+            4.774305555555555,
+            4.774305555555555,
+            5.208333333333333,
+            4.774305555555555,
+            6.076388888888889,
+            4.774305555555555,
+            5.642361111111111,
+            5.208333333333333,
+            4.774305555555555
+          ]
+        },
+        "timing_iterations_per_sample": 36,
+        "python_peak_bytes": {
+          "median": 323976,
+          "min": 323976,
+          "max": 324144,
+          "samples": [
+            324144,
+            323976,
+            323976,
+            323976,
+            323976
+          ]
+        },
+        "instrumented_work": {
+          "explicit_list_copy_calls": 10969,
+          "copied_elements": 120429
+        }
+      },
+      "after": {
+        "wall_ms": {
+          "median": 0.9249467289719626,
+          "min": 0.8402135514018692,
+          "max": 1.0545906542056074,
+          "samples": [
+            0.9055186915887851,
+            0.9503065420560748,
+            0.8402135514018692,
+            0.8796532710280374,
+            1.0242070093457942,
+            0.9249467289719626,
+            0.8676074766355141,
+            1.0545906542056074,
+            0.9548359813084112
+          ]
+        },
+        "cpu_ms": {
+          "median": 0.8761682242990654,
+          "min": 0.8031542056074766,
+          "max": 1.0952102803738317,
+          "samples": [
+            0.8761682242990654,
+            1.022196261682243,
+            0.8761682242990654,
+            0.8761682242990654,
+            1.022196261682243,
+            0.9491822429906542,
+            0.8031542056074766,
+            1.0952102803738317,
+            0.8761682242990654
+          ]
+        },
+        "timing_iterations_per_sample": 214,
+        "python_peak_bytes": {
+          "median": 20792,
+          "min": 20792,
+          "max": 20792,
+          "samples": [
+            20792,
+            20792,
+            20792,
+            20792,
+            20792
+          ]
+        },
+        "instrumented_work": {
+          "explicit_list_copy_calls": 0,
+          "copied_elements": 0
+        }
+      },
+      "cpu_ms_saved_per_call": 3.89813733125649,
+      "wall_ms_saved_per_call": 4.257506048805816,
+      "peak_bytes_saved": 303184
+    }
+  ],
+  "limits": [
+    "Cas de charge définis, pas un gain universel.",
+    "CPU et mémoire peuvent présenter un compromis; toutes les régressions sont conservées.",
+    "Aucune mesure énergie/CO2 ni coût énergétique de l’inférence.",
+    "Aucune contribution ou validation par les mainteneurs amont."
+  ]
+}

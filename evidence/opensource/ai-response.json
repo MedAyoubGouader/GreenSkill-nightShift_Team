@@ -1,0 +1,31 @@
+{
+  "finding": "Revue manuelle du seul extrait fourni : bfs_shortest_path copie le chemin complet pour chaque voisin et met aussi en file des chemins vers des nœuds déjà découverts. Les cycles et doublons amplifient ce travail inutile, même si chaque nœud n'est développé qu'une fois. Une file de nœuds et un dictionnaire de prédécesseurs, rempli à la première découverte, permettent de reconstruire seulement le chemin retourné. Sous les hypothèses usuelles de hachage, le remplacement a un coût O(V + E) en temps et O(V) en mémoire auxiliaire pour le sous-graphe accessible, doublons d'arêtes compris dans E. Ces bornes sont déduites du code, pas mesurées. L'ordre FIFO et le premier prédécesseur conservé préservent le premier plus court chemin.",
+  "conditions": [
+    "Contrat ciblé : graphe fini de type dict[str, list[str]], fermé ; chaque voisin est une clé du graphe et les nœuds sont hachables.",
+    "Conserver exactement l'ordre des listes de voisins ; aucune conversion des voisins en ensemble ni aucun tri.",
+    "Enregistrer le prédécesseur dès la première mise en file et ne jamais le remplacer. Supprimer les mises en file suivantes ne change pas l'ordre de première expansion des nœuds.",
+    "Retourner [start] lorsque start == goal, même si ce nœud est absent du dictionnaire. Si start est absent et différent de goal, l'accès graph[start] conserve le KeyError de la version fournie.",
+    "Un objectif inaccessible ou absent du graphe retourne [] ; les cycles, boucles sur soi-même et voisins répétés restent acceptés.",
+    "Le graphe et ses listes ne sont pas modifiés pendant l'appel. La fonction ne mute aucune entrée ; elle ne conserve que des références aux nœuds et construit une nouvelle liste résultat.",
+    "Le remplacement réutilise deque, déjà importé dans l'extrait ; son nom, sa signature et ses trois doctests sont conservés."
+  ],
+  "replacement_function": "def bfs_shortest_path(graph: dict, start, goal) -> list[str]:\n    \"\"\"Find the shortest path between `start` and `goal` nodes.\n    Args:\n        graph (dict): node/list of neighboring nodes key/value pairs.\n        start: start node.\n        goal: target node.\n    Returns:\n        Shortest path between `start` and `goal` nodes as a string of nodes.\n        'Not found' string if no path found.\n    Example:\n        >>> bfs_shortest_path(demo_graph, \"G\", \"D\")\n        ['G', 'C', 'A', 'B', 'D']\n        >>> bfs_shortest_path(demo_graph, \"G\", \"G\")\n        ['G']\n        >>> bfs_shortest_path(demo_graph, \"G\", \"Unknown\")\n        []\n    \"\"\"\n    if start == goal:\n        return [start]\n\n    predecessors = {start: start}\n    queue = deque([start])\n\n    while queue:\n        node = queue.popleft()\n        for neighbour in graph[node]:\n            if neighbour in predecessors:\n                continue\n\n            predecessors[neighbour] = node\n            if neighbour == goal:\n                path = [neighbour]\n                while path[-1] != start:\n                    path.append(predecessors[path[-1]])\n                path.reverse()\n                return path\n\n            queue.append(neighbour)\n\n    return []\n",
+  "tests_to_run": [
+    "Rejouer les trois doctests existants avec le demo_graph du module, dans un environnement d'exécution approuvé.",
+    "Premier chemin à égalité : avec {'S': ['A', 'B'], 'A': ['T'], 'B': ['T'], 'T': []}, attendre ['S', 'A', 'T'] ; inverser seulement les voisins de S et attendre ['S', 'B', 'T'].",
+    "Préférence pour le chemin le plus court : avec {'S': ['A', 'T'], 'A': ['B'], 'B': ['T'], 'T': []}, attendre ['S', 'T'].",
+    "Cycles et doublons : avec {'S': ['S', 'A', 'A'], 'A': ['S', 'A', 'T', 'T'], 'T': []}, attendre ['S', 'A', 'T']. Avec un objectif absent, attendre [] et vérifier la terminaison.",
+    "Absence de chemin : avec {'S': [], 'T': []}, attendre [] de S vers T ; avec {}, attendre ['S'] de S vers S.",
+    "Compatibilité des erreurs : avec {} de S vers T, attendre KeyError('S') dans les deux versions.",
+    "Non-mutation : comparer le dictionnaire et chacune de ses listes à une copie indépendante après les appels, y compris quand un résultat est trouvé et quand aucun chemin n'existe.",
+    "Comparaison différentielle : comparer les listes retournées par les deux versions sur de petits graphes finis fermés, dirigés ou non, avec différents ordres de voisins, cycles, doublons et objectifs inaccessibles.",
+    "Mesures à réaliser séparément de la validation fonctionnelle : comparer des chaînes longues et des graphes en couches comportant de nombreux chemins concurrents et doublons ; compter les mises en file et les éléments copiés dans les chemins. Pour le temps, échauffer, répéter et alterner l'ordre des versions, conserver les mesures brutes et publier médiane et étendue avec l'environnement ; mesurer le pic mémoire dans une phase distincte."
+  ],
+  "limitations": [
+    "Analyse statique manuelle des seules données fournies ; scanner AST, validation syntaxique, tests, benchmarks et instrumentation non exécutés.",
+    "Le remplacement est une proposition complète de cette seule fonction ; aucun fichier du projet cible n'a été modifié et aucune intégration au dépôt n'a été vérifiée.",
+    "L'équivalence est argumentée pour le contrat indiqué, sans garantie pour des objets personnalisés dont le hachage, l'égalité ou l'itération ont des effets de bord, ni pour une mutation concurrente du graphe.",
+    "Le surcoût constant du dictionnaire de prédécesseurs peut être défavorable sur de très petits graphes ; aucun gain pratique chiffré n'est établi.",
+    "Aucune économie d'énergie ou de CO2 n'est déduite des complexités. Il s'agit d'une étude locale de l'extrait TheAlgorithms/Python fourni, pas d'une contribution amont ni d'une preuve d'intégration au projet national du défi."
+  ]
+}

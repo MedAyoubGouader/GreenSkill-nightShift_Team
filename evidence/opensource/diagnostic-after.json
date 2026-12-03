@@ -1,0 +1,77 @@
+{
+  "tool": "GreenSkill",
+  "version": "1.0.0",
+  "language": "Python AST",
+  "mode": "read-only",
+  "policy": {
+    "critical_paths": [],
+    "max_staleness_ms": null,
+    "max_alert_delay_ms": null,
+    "preserve_archive": true,
+    "isolate_users": true
+  },
+  "findings": [
+    {
+      "id": "optimized.py:46:GS002",
+      "rule": "GS002",
+      "title": "Parcours imbriqué",
+      "path": "optimized.py",
+      "line": 46,
+      "end_line": 58,
+      "resource": "cpu",
+      "confidence": "low",
+      "status": "review_required",
+      "file_sha256": "c4265fab8efdf3808321a45990fb65f4f4aa5b9a233669ac197b17c176e2d8c5",
+      "critical_path": false,
+      "decision": "review",
+      "advice": "Vérifier la taille des collections, l'ordre et les doublons. Envisager un index local construit une fois ; préserver le premier résultat et les valeurs absentes.",
+      "required_checks": [
+        "équivalence fonctionnelle",
+        "isolation des utilisateurs",
+        "fraîcheur et délai des alertes",
+        "mesure avant/après"
+      ],
+      "measured_gain": null
+    },
+    {
+      "id": "optimized.py:94:GS002",
+      "rule": "GS002",
+      "title": "Parcours imbriqué",
+      "path": "optimized.py",
+      "line": 94,
+      "end_line": 98,
+      "resource": "cpu",
+      "confidence": "low",
+      "status": "review_required",
+      "file_sha256": "c4265fab8efdf3808321a45990fb65f4f4aa5b9a233669ac197b17c176e2d8c5",
+      "critical_path": false,
+      "decision": "review",
+      "advice": "Vérifier la taille des collections, l'ordre et les doublons. Envisager un index local construit une fois ; préserver le premier résultat et les valeurs absentes.",
+      "required_checks": [
+        "équivalence fonctionnelle",
+        "isolation des utilisateurs",
+        "fraîcheur et délai des alertes",
+        "mesure avant/après"
+      ],
+      "measured_gain": null
+    }
+  ],
+  "warnings": [],
+  "stats": {
+    "files_scanned": 1,
+    "bytes_scanned": 3148,
+    "entries_seen": 1,
+    "elapsed_ms": 30.85,
+    "findings": 2,
+    "source_code_executed": false
+  },
+  "limits": {
+    "max_file_bytes": 524288,
+    "max_total_bytes": 12582912,
+    "max_files": 500,
+    "max_entries": 20000,
+    "max_findings": 300
+  },
+  "coverage": "complete_within_declared_scope",
+  "disclaimer": "Pistes à confirmer par Claude et des tests. Aucun gain énergétique ou carbone mesuré. Aucun code du projet exécuté. Les autres langages nécessitent une revue manuelle."
+}

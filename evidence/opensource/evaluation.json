@@ -1,0 +1,26 @@
+{
+  "status": "verified_on_recorded_contract_and_workloads",
+  "engine": "Codex, fresh independent agent context",
+  "workflow": [
+    "Read archived GreenSkill prompt and public source excerpt",
+    "Propose correction without running target code",
+    "Review proposal and apply with GreenSkill apply_plan",
+    "Run deterministic differential tests and upstream doctests",
+    "Measure three explicit workloads with alternating calibrated batches",
+    "Tokenize archived task text and saved JSON response with named reference encoding"
+  ],
+  "prompt_scope": "GreenSkill main instructions and rules/security/verification, source function and explicit contract. Later token-cost reference is not part of the archived prompt.",
+  "claude_runtime_tested": false,
+  "provider_usage_observed": false,
+  "token_cost_status": "reference_text_estimate_not_provider_usage",
+  "raw_response_storage": "JSON response saved by the independent agent, parsed and serialized as UTF-8 for the evidence file; not a raw network trace.",
+  "comparisons_passed": 4864,
+  "upstream_doctests_passed_per_version": 6,
+  "artifacts_sha256": {
+    "prompt.txt": "d2880cc21e4038ae08296da98fcf94feaa349f4ad8fabb18c80e6267f3058279",
+    "ai-response.json": "3a8e0b5a82c4916933962b4924d4bce6b2d52096b5c6fa2aa337748d07fd9893",
+    "results.json": "b4ef55afbe6f20d8ecef9fbe94ab4b2d47f42a7a9085d364bc3b74f125c0db19",
+    "token-comparison.json": "f97508f8c29bbc32a2f5206917f3905870cef4d65bea5ff0791a40f3b2893186",
+    "correction.diff": "27c884c046b3b81732938842012b8bfe4026161d92f6fce46e231484f80b648d"
+  }
+}
